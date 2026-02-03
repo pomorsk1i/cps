@@ -28,6 +28,27 @@ body {
     font-family: 'TT Lakes', Arial, sans-serif;
 }
 
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 2px solid #41F6D7;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+button:active { 
+    opacity: 1;
+    transform: scale(0.98); /* Эффект "вдавливания" */
+}
+
 .main_header{
     height: 88px;
     box-shadow: 0 2px 4px #D9FFF5;
@@ -80,7 +101,7 @@ body {
     display: none;
 }
 
-aside{
+nav{
     display: flex;
     width: 100%;
     overflow-x: auto;
@@ -91,12 +112,12 @@ aside{
     gap: 16px;
 }
 
-aside::-webkit-scrollbar {
+nav::-webkit-scrollbar {
     display: none;
     height: 0;
 }
 
-.aside_main{
+.aside_main__list{
     display: flex;
     height: 75px;
     min-width: 260px;
@@ -105,12 +126,15 @@ aside::-webkit-scrollbar {
     margin-left: -10px;
 }
 
-.aside_main__button{
-    align-items: center;
-    justify-content: center;
+.aside_main__item:first-child .aside_main__button-text {
+    border: 2px solid #B8FFEC;
     border-radius: 6px;
     background-color: #fff;
-    border: 2px solid #B8FFEC;
+}
+
+.aside_main__item {
+    display: flex;
+    align-items: center;
     padding: 8px;
 }
 
@@ -122,16 +146,7 @@ aside::-webkit-scrollbar {
     white-space: nowrap;
     color: #7E7E82;
     text-decoration: none;
-}
-
-.aside_main__button2{
-    padding: 10px;
-}
-
-.aside_main__button2-text{
-    padding: 16px;
-    text-decoration: none;
-    color: #7E7E82;
+    padding: 8px;
 }
 
 .main_block{
@@ -227,7 +242,7 @@ aside::-webkit-scrollbar {
 }
 
 @media (min-width: 1120px){
-    aside{
+    nav{
         overflow-x: hidden;
         overflow-y: hidden;
         -webkit-overflow-scrolling: touch;
