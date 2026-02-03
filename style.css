@@ -154,7 +154,6 @@ aside::-webkit-scrollbar {
 
 .main_block__picture{
     display: flex;
-    margin-left: -20px;
     margin-top: 16px;
 }
 .main_block__text-hidden{
@@ -180,13 +179,17 @@ aside::-webkit-scrollbar {
         width: 50%;
         height: auto;
         max-width: 50%;
+        flex: 0 0 50%;
+        margin-top: 0;
+        align-self: flex-start;
     }
 
     .main_block{
         display: flex;
         gap: 20px;
         align-items: flex-start;
-        flex-wrap: wrap;
+        flex-wrap: nowrap;
+
     }
 
     .main_block__text{
@@ -208,6 +211,20 @@ aside::-webkit-scrollbar {
     .main_block__picture-img{
         border-radius: 10px;
     }
+
+   
+    
+    
+    .main_header__burger_menu { order: 10;}
+    .main_header__divider     { order: 20;}
+    .main_header__group       { order: 30; margin-right: auto;}
+    .main_header__repair      { order: 40;}
+    .main_header__checkstatus { order: 50;}
+    .main_header__call        {display: flex; order: 35;}
+    .main_header__chat        {display: flex; order: 36;}
+    .main_header__profile     {display: flex; order: 37;}
+    .main_header__divider2    {display: flex; order: 38;}
+}
 
 @media (min-width: 1120px){
     aside{
@@ -256,32 +273,31 @@ aside::-webkit-scrollbar {
 
     .text_contenier{
         max-width: 50%;
+        line-height: 1.6;
     }
 
     .main_block__text-hidden2{
-        display: block;
+        display: inline;
+    }
+
+    .main_block{
+         align-items: flex-start;
+         flex-wrap: nowrap;
     }
 
     .main_block__picture{
         width: 50%;
         height: auto;
         max-width: 50%;
+        flex: 0 0 50%;
+        margin-top: 0;
+        align-self: flex-start;
     }
 
     .main_block__picture-img{
         border-radius: 10px;
+        margin-top: 0;
+        align-self: flex-start;
     }
 
-}   
-    
-    
-    .main_header__burger_menu { order: 10;}
-    .main_header__divider     { order: 20;}
-    .main_header__group       { order: 30; margin-right: auto;}
-    .main_header__repair      { order: 40;}
-    .main_header__checkstatus { order: 50;}
-    .main_header__call        {display: flex; order: 35;}
-    .main_header__chat        {display: flex; order: 36;}
-    .main_header__profile     {display: flex; order: 37;}
-    .main_header__divider2    {display: flex; order: 38;}
 }
